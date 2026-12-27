@@ -1,5 +1,7 @@
 # Xeno Agent - AI-Powered Customer Re-Engagement
 
+![CI](https://github.com/moorthy00/Re-Engagement-Agent-/actions/workflows/ci.yml/badge.svg)
+
 ![Free Tier Friendly](https://img.shields.io/badge/Built_with-Gemini_Free_Tier-blue)
 ![Zero Paid APIs](https://img.shields.io/badge/Zero-Paid_APIs-success)
 
